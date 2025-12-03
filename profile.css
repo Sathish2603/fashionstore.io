@@ -1,0 +1,265 @@
+body {
+    font-family: Helvetica;
+    margin: 0px;
+    padding: 0px;
+    
+}
+
+.h1{
+
+    text-align: center;
+    background-color: darkslategray;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    
+}
+h1 {
+    padding: 15px;
+    margin: 0px;
+    margin: auto  
+}
+.img{
+    width: 20px;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.login{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.login a{
+    color: rgb(3, 41, 0);
+}
+.login a:hover{
+    color:rgb(43, 57, 19);
+}
+
+
+/*div {
+    text-align: center;
+}*/
+
+.s1 {
+    background-color: darkseagreen;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    line-height: 40px;
+    padding-top: 20px;
+}
+
+.i1 {
+    width: 30px;
+    height: 30px;
+
+}
+
+div a {
+    color: darkslategray;
+    text-decoration: none;
+    font-size: larger;
+    font-weight: 600;
+    padding: 5px;
+}
+
+div a:hover {
+    color: darkcyan;
+}
+
+div a:active{
+    color: darkolivegreen;
+}
+
+.d1 {
+    min-width: 70px;
+    padding: 5px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+    
+}
+
+.d2 {
+    min-width: 70px;
+    padding: 5px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+
+}
+
+.d3 {
+    min-width: 70px;
+    padding: 5px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.d4 {
+   min-width: 70px;
+   padding: 5px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.d5 {
+    min-width: 70px;
+    padding: 5px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.s2{
+    padding: 40px;
+}
+
+.s2d1{
+    width: 900px;
+    height: 400px;
+    background-image: url(pexels-roman-odintsov-12725452.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 20px;
+    margin: auto;  
+    background-color: ivory; 
+}
+
+.i2{
+    width: 300px;
+    height: 200px;
+}
+.i3{
+    width: 300px;
+    height: 200px;
+}
+.i4{
+    width: 300px;
+    height: 200px;
+}
+.i5{
+    width: 300px;
+    height: 200px;
+}
+.i6{
+    width: 300px;
+    height: 200px;
+}
+
+.s3{
+    width: 900px;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 50px;
+    margin: auto;
+    padding: 50px;
+}
+.s3d1{
+    width:300px ;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+   
+    
+}
+
+.s3d2{
+    width:300px ;
+    height: auto;
+     display: flex;
+    flex-direction: column;
+    
+    
+}
+
+.s3d3{
+    width:300px ;
+    height: auto;
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.s3d4{
+    width:300px ;
+    height: auto;
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.s3d5{
+    width:300px ;
+    height: auto;
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;   
+}
+div .s3d1 a{
+    text-decoration: underline;
+}
+div .s3d2 a{
+    text-decoration: underline;
+}
+div .s3d3 a{
+    text-decoration: underline;
+}
+div .s3d4 a{
+    text-decoration: underline;
+}
+div .s3d5 a{
+    text-decoration: underline;
+}
+
+.s3d1, .s3d2, .s3d3, .s3d4, .s3d5{
+    background-color: black;
+}
+
+.s4{
+    background-color: darkseagreen ;
+    padding: 13px;
+}
+.s4 ul{
+    display: flex;
+    justify-content: space-evenly;
+}
+ul{
+    list-style: none;
+}
+
+
+
